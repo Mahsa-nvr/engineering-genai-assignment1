@@ -1,0 +1,21 @@
+{
+  "pair_id": "Anvari-pair3",
+  "domain": "mathematics education",
+  "paper_a": {
+    "title": "Exploring Mathematics Problems Prepares Children to Learn from Instruction",
+    "authors": "Marci S. DeCaro and Bethany Rittle-Johnson",
+    "year": 2012,
+    "doi_or_url": "https://cdn.vanderbilt.edu/vu-sub/wp-content/uploads/sites/280/2023/08/02211010/ATME3_DeCaroRittle-Johnson_JECP2012.pdf"
+  },
+  "paper_b": {
+    "title": "An Alternative Time for Telling: When Conceptual Instruction Prior to Problem Solving Improves Mathematical Knowledge",
+    "authors": "Emily R. Fyfe, Marci S. DeCaro, and Bethany Rittle-Johnson",
+    "year": 2014,
+    "doi_or_url": "https://doi.org/10.1111/bjep.12035"
+  },
+  "conflicting_claim": "Children learn mathematical equivalence more effectively when they solve problems before receiving conceptual instruction.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Results, Conceptual Knowledge, Figure 1: the solve-then-instruct group scored 67%, compared with 60% for the instruct-then-solve group (p = .026).",
+  "evidence_b": "Results: instructing children before problem solving improved procedural knowledge and conceptual knowledge of equation structure.",
+  "explanation": "DeCaro and Rittle-Johnson found a conceptual-learning advantage for solving problems first. Fyfe et al. found an advantage for instruction first on equation-structure knowledge and procedural knowledge. Fyfe et al. changed the problem sets and made the self-explanation prompts more concept-focused, so the reversed result may depend on the design of the problem-solving activity."
+}

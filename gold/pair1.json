@@ -1,0 +1,21 @@
+{
+  "pair_id": "Anvari-pair1",
+  "domain": "social psychology",
+  "paper_a": {
+    "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance",
+    "authors": "Dana R. Carney, Amy J. C. Cuddy, and Andy J. Yap",
+    "year": 2010,
+    "doi_or_url": "https://doi.org/10.1177/0956797610383437"
+  },
+  "paper_b": {
+    "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women",
+    "authors": "Eva Ranehill, Anna Dreber, Magnus Johannesson, Susanne Leiberg, Sunhae Sul, and Roberto A. Weber",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1177/0956797614553946"
+  },
+  "conflicting_claim": "High-power poses increase financial risk-taking compared with low-power poses.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Results: 86.36% of high-power posers chose the gamble, compared with 60% of low-power posers (N = 42, p < .05).",
+  "evidence_b": "Results and Figure 1: the gain-domain risk-taking difference was not statistically significant (p = .215, 95% CI [-0.085, 0.019]).",
+  "explanation": "Carney et al. found that participants assigned to high-power poses were more likely to take a financial gamble. Ranehill et al. did not reproduce that result in a larger study using similar procedures. The replication leaves uncertainty about the size of any effect."
+}

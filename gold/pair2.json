@@ -1,0 +1,21 @@
+{
+  "pair_id": "Anvari-pair2",
+  "domain": "software engineering",
+  "paper_a": {
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "authors": "Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, and Karthik Narasimhan",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2310.06770"
+  },
+  "paper_b": {
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "authors": "John Yang, Carlos E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao, Karthik Narasimhan, and Ofir Press",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2405.15793"
+  },
+  "conflicting_claim": "The reported issue-resolution rate of GPT-4 Turbo on the full SWE-bench test set depends on how the model is given access to the repository.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Table 5: GPT-4 Turbo with BM25 retrieval resolved 1.31% of the full SWE-bench test set.",
+  "evidence_b": "Section 5 and Table 1: SWE-agent with GPT-4 Turbo resolved 12.47% of the full SWE-bench test set (286 of 2,294 tasks).",
+  "explanation": "The papers report substantially different resolution rates for GPT-4 Turbo on the full SWE-bench test set. The original evaluation used a non-interactive retrieval setup, while SWE-agent let the model inspect and edit repository files and run commands. The comparison shows a difference between the overall setups and does not isolate the effect of any single feature."
+}
