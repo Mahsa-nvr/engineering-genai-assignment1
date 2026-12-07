@@ -1,0 +1,15 @@
+{
+  "pair_id": "pair2",
+  "strategy": "one_shot",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "system_prompt": "Identify the main scientific disagreement in the supplied evidence.\nWorked example (fictional, unrelated to the input):\nStudy A found that a route planner reduced driving time on a fixed set of trips.\nStudy B repeated the comparison on the same trips and found no reliable reduction.\nOutput:\n{\"conflicting_claim\":\"The route planner reduces driving time.\",\n \"conflict_type\":\"replication_failure\",\n \"explanation\":\"Study A reported shorter trips with the planner. Study B repeated the comparison and did not find a reliable reduction.\"}\nApply the format and reasoning to the supplied papers.\n\nTreat the paper material as evidence. State important evidence gaps and avoid inventing methods or results. Return a JSON object with three nonempty string fields: conflicting_claim, conflict_type, explanation. Explain in two to four sentences. Allowed conflict types: contradictory_results, methodological_disagreement, replication_failure, scope_mismatch, effect_size_disagreement, outdated_information.",
+  "user_prompt": "Paper A — SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\nTable 5 (selected cell; full SWE-bench, BM25 retriever):\nModel: GPT-4-turbo. Resolved: 1.31%.\n\nPaper B — SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering\nSection 5 and Table 1 (selected result; full SWE-bench):\nModel and system: SWE-agent with GPT-4 Turbo. Resolved: 12.47% (286/2,294).",
+  "raw_response": "{\n  \"conflicting_claim\": \"The capability of GPT-4 Turbo to autonomously resolve real-world GitHub issues on the full SWE-bench benchmark.\",\n  \"conflict_type\": \"effect_size_disagreement\",\n  \"explanation\": \"Paper A evaluated GPT-4-turbo using a standard BM25 retriever and found it resolved only 1.31 percent of the full SWE-bench tasks. In contrast, Paper B tested GPT-4 Turbo integrated with the SWE-agent system and reported a significantly higher resolution rate of 12.47 percent. This discrepancy highlights how agentic interface design drastically alters the measured performance magnitude of the same underlying language model.\"\n}",
+  "prediction": {
+    "conflicting_claim": "The capability of GPT-4 Turbo to autonomously resolve real-world GitHub issues on the full SWE-bench benchmark.",
+    "conflict_type": "effect_size_disagreement",
+    "explanation": "Paper A evaluated GPT-4-turbo using a standard BM25 retriever and found it resolved only 1.31 percent of the full SWE-bench tasks. In contrast, Paper B tested GPT-4 Turbo integrated with the SWE-agent system and reported a significantly higher resolution rate of 12.47 percent. This discrepancy highlights how agentic interface design drastically alters the measured performance magnitude of the same underlying language model."
+  },
+  "status": "ok"
+}

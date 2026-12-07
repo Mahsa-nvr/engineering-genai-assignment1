@@ -1,0 +1,15 @@
+{
+  "pair_id": "pair2",
+  "strategy": "structured",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "system_prompt": "Identify the shared question. Compare the result and outcome measure reported by each paper. Check whether their methods, scope, or comparison groups differ. Use those checks to identify and classify the disagreement.\nTreat the paper material as evidence. State important evidence gaps and avoid inventing methods or results. Return a JSON object with three nonempty string fields: conflicting_claim, conflict_type, explanation. Explain in two to four sentences. Allowed conflict types: contradictory_results, methodological_disagreement, replication_failure, scope_mismatch, effect_size_disagreement, outdated_information.",
+  "user_prompt": "Paper A — SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\nTable 5 (selected cell; full SWE-bench, BM25 retriever):\nModel: GPT-4-turbo. Resolved: 1.31%.\n\nPaper B — SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering\nSection 5 and Table 1 (selected result; full SWE-bench):\nModel and system: SWE-agent with GPT-4 Turbo. Resolved: 12.47% (286/2,294).",
+  "raw_response": "{\n  \"conflicting_claim\": \"The two papers report substantially different resolution rates for GPT-4-turbo on the full SWE-bench benchmark, with Paper A reporting 1.31% and Paper B reporting 12.47%.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A evaluates raw GPT-4-turbo coupled with a standard BM25 retriever to directly resolve GitHub issues, resulting in a low success rate. In contrast, Paper B evaluates GPT-4-turbo embedded within a specialized Agent-Computer Interface framework called SWE-agent, which provides tailored tools for browsing and editing code. This fundamental difference in the agentic methodology and system design explains the vast performance discrepancy between the two evaluations.\"\n}",
+  "prediction": {
+    "conflicting_claim": "The two papers report substantially different resolution rates for GPT-4-turbo on the full SWE-bench benchmark, with Paper A reporting 1.31% and Paper B reporting 12.47%.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A evaluates raw GPT-4-turbo coupled with a standard BM25 retriever to directly resolve GitHub issues, resulting in a low success rate. In contrast, Paper B evaluates GPT-4-turbo embedded within a specialized Agent-Computer Interface framework called SWE-agent, which provides tailored tools for browsing and editing code. This fundamental difference in the agentic methodology and system design explains the vast performance discrepancy between the two evaluations."
+  },
+  "status": "ok"
+}

@@ -1,3 +1,0 @@
-Results (short excerpt):
-"no significant impact of physical position on either risk-taking in the gain domain"
-Reported gain-domain mean difference: −0.033; 95% CI [−0.085, 0.019]; p = .215.

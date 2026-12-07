@@ -1,0 +1,15 @@
+{
+  "pair_id": "pair3",
+  "strategy": "structured",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "system_prompt": "Identify the shared question. Compare the result and outcome measure reported by each paper. Check whether their methods, scope, or comparison groups differ. Use those checks to identify and classify the disagreement.\nTreat the paper material as evidence. State important evidence gaps and avoid inventing methods or results. Return a JSON object with three nonempty string fields: conflicting_claim, conflict_type, explanation. Explain in two to four sentences. Allowed conflict types: contradictory_results, methodological_disagreement, replication_failure, scope_mismatch, effect_size_disagreement, outdated_information.",
+  "user_prompt": "Paper A — Exploring Mathematics Problems Prepares Children to Learn from Instruction\nResults, Conceptual Knowledge (short excerpt):\n\"children given the solve-instruct order scored higher on the conceptual knowledge measure\"\nConceptual knowledge: solve then instruct 67%; instruct then solve 60%.\n\nPaper B — An Alternative Time for Telling: When Conceptual Instruction Prior to Problem Solving Improves Mathematical Knowledge\nAbstract, Results (short excerpt):\n\"greater procedural knowledge and conceptual knowledge of equation structures than delaying instruction until after problem solving\"\nThe sentence describes the result of providing conceptual instruction first.",
+  "raw_response": "{\n  \"conflicting_claim\": \"Paper A claims that problem solving prior to instruction leads to higher conceptual knowledge, whereas Paper B claims that instruction prior to problem solving yields greater conceptual knowledge.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A reports that children who solve problems before receiving instruction achieve higher conceptual knowledge scores compared to the reverse order. Conversely, Paper B states that providing conceptual instruction prior to problem solving improves mathematical knowledge more than delaying it. These papers directly oppose each other regarding the optimal temporal order of instruction and problem-solving for learning.\"\n}",
+  "prediction": {
+    "conflicting_claim": "Paper A claims that problem solving prior to instruction leads to higher conceptual knowledge, whereas Paper B claims that instruction prior to problem solving yields greater conceptual knowledge.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports that children who solve problems before receiving instruction achieve higher conceptual knowledge scores compared to the reverse order. Conversely, Paper B states that providing conceptual instruction prior to problem solving improves mathematical knowledge more than delaying it. These papers directly oppose each other regarding the optimal temporal order of instruction and problem-solving for learning."
+  },
+  "status": "ok"
+}

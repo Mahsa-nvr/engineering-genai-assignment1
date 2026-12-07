@@ -1,0 +1,11 @@
+{
+  "pair_id": "pair2",
+  "paper_a": {
+    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+    "text": "Table 5 (selected cell; full SWE-bench, BM25 retriever):\nModel: GPT-4-turbo. Resolved: 1.31%."
+  },
+  "paper_b": {
+    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+    "text": "Section 5 and Table 1 (selected result; full SWE-bench):\nModel and system: SWE-agent with GPT-4 Turbo. Resolved: 12.47% (286/2,294)."
+  }
+}

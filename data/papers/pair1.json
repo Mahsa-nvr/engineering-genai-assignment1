@@ -1,0 +1,11 @@
+{
+  "pair_id": "pair1",
+  "paper_a": {
+    "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance",
+    "text": "Results (short excerpt; intervening text omitted):\n\"86.36% took the gambling risk\" … \"only 60% of the low-power posers took the risk\"\nThe preceding sentence identifies the first group as the high-power posers."
+  },
+  "paper_b": {
+    "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women",
+    "text": "Results (short excerpt):\n\"no significant impact of physical position on either risk-taking in the gain domain\"\nReported gain-domain mean difference: −0.033; 95% CI [−0.085, 0.019]; p = .215."
+  }
+}

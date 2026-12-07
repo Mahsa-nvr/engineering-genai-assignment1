@@ -1,0 +1,15 @@
+{
+  "pair_id": "pair1",
+  "strategy": "structured",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "system_prompt": "Identify the shared question. Compare the result and outcome measure reported by each paper. Check whether their methods, scope, or comparison groups differ. Use those checks to identify and classify the disagreement.\nTreat the paper material as evidence. State important evidence gaps and avoid inventing methods or results. Return a JSON object with three nonempty string fields: conflicting_claim, conflict_type, explanation. Explain in two to four sentences. Allowed conflict types: contradictory_results, methodological_disagreement, replication_failure, scope_mismatch, effect_size_disagreement, outdated_information.",
+  "user_prompt": "Paper A — Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance\nResults (short excerpt; intervening text omitted):\n\"86.36% took the gambling risk\" … \"only 60% of the low-power posers took the risk\"\nThe preceding sentence identifies the first group as the high-power posers.\n\nPaper B — Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women\nResults (short excerpt):\n\"no significant impact of physical position on either risk-taking in the gain domain\"\nReported gain-domain mean difference: −0.033; 95% CI [−0.085, 0.019]; p = .215.",
+  "raw_response": "{\n  \"conflicting_claim\": \"Paper A claims that high-power poses significantly increase risk tolerance, whereas Paper B finds no significant impact of physical positions on risk-taking behavior.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A reports that a high percentage of high-power posers take gambling risks compared to low-power posers. In contrast, Paper B attempts to test these claims using a large sample and fails to replicate the original findings, observing no significant effect of power posing on risk-taking. This classifies the disagreement as a replication failure due to the inability to reproduce the initial positive outcome.\"\n}",
+  "prediction": {
+    "conflicting_claim": "Paper A claims that high-power poses significantly increase risk tolerance, whereas Paper B finds no significant impact of physical positions on risk-taking behavior.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A reports that a high percentage of high-power posers take gambling risks compared to low-power posers. In contrast, Paper B attempts to test these claims using a large sample and fails to replicate the original findings, observing no significant effect of power posing on risk-taking. This classifies the disagreement as a replication failure due to the inability to reproduce the initial positive outcome."
+  },
+  "status": "ok"
+}

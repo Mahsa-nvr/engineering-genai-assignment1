@@ -1,0 +1,15 @@
+{
+  "pair_id": "pair1",
+  "strategy": "zero_shot",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "system_prompt": "Identify the main scientific disagreement in the supplied evidence.\nTreat the paper material as evidence. State important evidence gaps and avoid inventing methods or results. Return a JSON object with three nonempty string fields: conflicting_claim, conflict_type, explanation. Explain in two to four sentences. Allowed conflict types: contradictory_results, methodological_disagreement, replication_failure, scope_mismatch, effect_size_disagreement, outdated_information.",
+  "user_prompt": "Paper A — Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance\nResults (short excerpt; intervening text omitted):\n\"86.36% took the gambling risk\" … \"only 60% of the low-power posers took the risk\"\nThe preceding sentence identifies the first group as the high-power posers.\n\nPaper B — Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women\nResults (short excerpt):\n\"no significant impact of physical position on either risk-taking in the gain domain\"\nReported gain-domain mean difference: −0.033; 95% CI [−0.085, 0.019]; p = .215.",
+  "raw_response": "{\n  \"conflicting_claim\": \"Paper A claims that high-power poses significantly increase risk-taking behavior, whereas Paper B reports no significant impact of physical positions on risk-taking.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A concludes that brief nonverbal power poses affect risk tolerance, noting that a notably higher percentage of high-power posers take gambling risks compared to low-power posers. Conversely, Paper B attempts to assess robustness with a large sample and finds no significant impact of physical positioning on risk-taking. This presents a direct contradiction between the initial positive findings and subsequent replication efforts.\"\n}",
+  "prediction": {
+    "conflicting_claim": "Paper A claims that high-power poses significantly increase risk-taking behavior, whereas Paper B reports no significant impact of physical positions on risk-taking.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A concludes that brief nonverbal power poses affect risk tolerance, noting that a notably higher percentage of high-power posers take gambling risks compared to low-power posers. Conversely, Paper B attempts to assess robustness with a large sample and finds no significant impact of physical positioning on risk-taking. This presents a direct contradiction between the initial positive findings and subsequent replication efforts."
+  },
+  "status": "ok"
+}

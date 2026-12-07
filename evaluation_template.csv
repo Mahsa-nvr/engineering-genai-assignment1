@@ -1,0 +1,10 @@
+pair,strategy,correct_type,correct_claim,explanation_score_1_to_5,observation
+pair1,zero_shot,,,,
+pair1,one_shot,,,,
+pair1,structured,,,,
+pair2,zero_shot,,,,
+pair2,one_shot,,,,
+pair2,structured,,,,
+pair3,zero_shot,,,,
+pair3,one_shot,,,,
+pair3,structured,,,,

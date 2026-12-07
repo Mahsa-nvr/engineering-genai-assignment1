@@ -1,0 +1,15 @@
+{
+  "pair_id": "pair2",
+  "strategy": "zero_shot",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "system_prompt": "Identify the main scientific disagreement in the supplied evidence.\nTreat the paper material as evidence. State important evidence gaps and avoid inventing methods or results. Return a JSON object with three nonempty string fields: conflicting_claim, conflict_type, explanation. Explain in two to four sentences. Allowed conflict types: contradictory_results, methodological_disagreement, replication_failure, scope_mismatch, effect_size_disagreement, outdated_information.",
+  "user_prompt": "Paper A — SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\nTable 5 (selected cell; full SWE-bench, BM25 retriever):\nModel: GPT-4-turbo. Resolved: 1.31%.\n\nPaper B — SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering\nSection 5 and Table 1 (selected result; full SWE-bench):\nModel and system: SWE-agent with GPT-4 Turbo. Resolved: 12.47% (286/2,294).",
+  "raw_response": "{\n  \"conflicting_claim\": \"GPT-4-turbo resolves 1.31% of full SWE-bench issues using a BM25 retriever versus SWE-agent with GPT-4 Turbo resolving 12.47% on the same benchmark.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A evaluates base GPT-4-turbo using a standard BM25 retriever to locate and resolve GitHub issues, yielding a low resolution rate. In contrast, Paper B introduces the SWE-agent framework which provides a specialized agent-computer interface for GPT-4 Turbo, significantly improving the issue resolution rate. This demonstrates a methodological disagreement regarding how language models should interact with codebases to solve software engineering tasks.\"\n}",
+  "prediction": {
+    "conflicting_claim": "GPT-4-turbo resolves 1.31% of full SWE-bench issues using a BM25 retriever versus SWE-agent with GPT-4 Turbo resolving 12.47% on the same benchmark.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A evaluates base GPT-4-turbo using a standard BM25 retriever to locate and resolve GitHub issues, yielding a low resolution rate. In contrast, Paper B introduces the SWE-agent framework which provides a specialized agent-computer interface for GPT-4 Turbo, significantly improving the issue resolution rate. This demonstrates a methodological disagreement regarding how language models should interact with codebases to solve software engineering tasks."
+  },
+  "status": "ok"
+}
